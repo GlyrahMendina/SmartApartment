@@ -1,0 +1,140 @@
+body {
+box-sizing: border-box;
+}
+
+.gradient-bg {
+background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+}
+
+.card-hover {
+transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+transform: translateY(-2px);
+box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+display: none;
+}
+
+.fade-in {
+animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(10px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+/* Custom scrollbar for better UX */
+::-webkit-scrollbar {
+width: 8px;
+}
+
+::-webkit-scrollbar-track {
+background: #f1f1f1;
+border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+background: #c1c1c1;
+border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+background: #a8a8a8;
+}
+
+/* Form focus states */
+input:focus, select:focus, textarea:focus {
+outline: none;
+border-color: #1e40af;
+box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1);
+}
+
+/* Button hover effects */
+button {
+transition: all 0.2s ease;
+}
+
+button:hover {
+transform: translateY(-1px);
+}
+
+button:active {
+transform: translateY(0);
+}
+
+/* Table styling */
+table {
+border-collapse: collapse;
+}
+
+th, td {
+border-bottom: 1px solid #e5e7eb;
+}
+
+/* Modal backdrop blur effect */
+.modal-backdrop {
+backdrop-filter: blur(4px);
+}
+
+/* Progress bars */
+.progress-bar {
+transition: width 0.3s ease;
+}
+
+/* Status badges */
+.status-badge {
+display: inline-flex;
+align-items: center;
+padding: 0.25rem 0.75rem;
+border-radius: 9999px;
+font-size: 0.75rem;
+font-weight: 500;
+}
+
+/* Responsive design helpers */
+@media (max-width: 768px) {
+.mobile-hidden {
+display: none;
+}
+
+.mobile-full {
+    width: 100%;
+}
+
+}
+
+/* Loading states */
+.loading {
+opacity: 0.6;
+pointer-events: none;
+}
+
+.loading::after {
+content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+width: 20px;
+height: 20px;
+margin: -10px 0 0 -10px;
+border: 2px solid #f3f3f3;
+border-top: 2px solid #1e40af;
+border-radius: 50%;
+animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+0% { transform: rotate(0deg); }
+100% { transform: rotate(360deg); }
+}
